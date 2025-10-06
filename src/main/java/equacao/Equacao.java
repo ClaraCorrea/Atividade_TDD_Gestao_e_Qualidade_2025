@@ -50,14 +50,15 @@ public class Equacao {
         this.valorC = valorC;
     }
     
+    
     /**
      * Realiza o cálculo do delta.
      * 
      * @return Um real com o delta da equacao
      */
     public double getDelta() {
-        //Cálculo delta      
-        return Double.NaN;
+        double delta = Math.pow(getValorB(), 2) - 4 * getValorA() * getValorC();   
+        return delta;
     }
 
     
@@ -68,7 +69,8 @@ public class Equacao {
      */
     public double getRaiz1() {
         //Cálculo x1  
-        return 0;
+        double raiz1 =  (-getValorB() + Math.sqrt(getDelta())) / (2 * getValorA());
+        return raiz1;
     }
     
     /**
@@ -78,6 +80,7 @@ public class Equacao {
      */
     public double getRaiz2() {
         //Cálculo x2  
-        return 0;
+        double raiz2 =  (-getValorB() - Math.sqrt(getDelta())) / (2 * getValorA());
+        return raiz2;
     }
 }
